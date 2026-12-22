@@ -62,6 +62,6 @@ I am passionate about working with data, exploring patterns, solving business pr
 To continuously improve my analytical and technical skills by working on real-world projects and building practical solutions that turn data into actionable business insights.
 
 ### 📫 Connect With Me
-- **LinkedIn:** [Susmita Malik](www.linkedin.com/in/susmita-malik-9206322a1)
+- **LinkedIn:**  [Susmita Malik](https://www.linkedin.com/in/susmita-malik-9206322a1/)
 - **GitHub:** [My GitHub Profile](https://github.com/susmita-malik)
   
