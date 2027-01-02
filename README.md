@@ -1,6 +1,6 @@
 # Data Warehouse and Analytics Project
 
-This project builds a data warehouse in **SQL Server** that combines sales data from CRM and ERP systems into a clean, analysis-ready model. It is a portfolio project covering ETL, data cleaning, data modeling and documentation.
+This project builds a data warehouse in **SQL Server** that combines sales data from CRM and ERP systems into a clean, analysis-ready model. It is a portfolio project covering ETL, data cleaning, data modeling, SQL analysis and documentation.
 
 ---
 
@@ -55,6 +55,8 @@ The Gold layer uses a star schema with one fact view and two dimension views:
 6. Run `EXEC silver.load_silver;`
 7. Run `scripts/gold/ddl_gold.sql`.
 8. Run the scripts in `tests/` to check data quality.
+9. Run the scripts in `analysis/` to explore the data and create the report views.
+   `02_advanced_analytics.sql` requires SQL Server 2022 or newer.
 
 ---
 
@@ -62,6 +64,7 @@ The Gold layer uses a star schema with one fact view and two dimension views:
 
 ```
 sql-data-warehouse-project/
+├── analysis/        # SQL analysis and report views
 ├── datasets/        # CRM and ERP CSV files
 ├── docs/            # Diagrams, data catalog, naming conventions
 ├── scripts/
@@ -85,12 +88,18 @@ sql-data-warehouse-project/
 
 ---
 
-## 📊 Analytics & Reporting (Coming Soon)
+## 📊 Analytics & Reporting
 
-SQL-based analysis of:
-- **Customer Behavior**
-- **Product Performance**
-- **Sales Trends**
+SQL analysis of customer behavior, product performance and sales trends.
+
+| Script | What it does |
+|---|---|
+| [Sales Exploration](analysis/01_sales_exploration.sql) | Key measures, comparisons, rankings and monthly trends |
+| [Advanced Analytics](analysis/02_advanced_analytics.sql) | Running totals, yearly product performance, category share and segmentation |
+| [Customer Report](analysis/03_report_customers.sql) | Creates `gold.report_customers` with customer segments, age groups and KPIs |
+| [Product Report](analysis/04_report_products.sql) | Creates `gold.report_products` with product segments and KPIs |
+
+**SQL techniques used:** CTEs, subqueries, window functions, `CASE` expressions and views.
 
 ---
 
@@ -98,15 +107,23 @@ SQL-based analysis of:
 
 Hi! I'm **Susmita Malik**, an aspiring Data Analyst interested in turning raw data into meaningful insights.
 
-- **SQL:** Joins, Subqueries, CTEs, Window Functions
-- **Excel:** Data Cleaning, Pivot Tables, XLOOKUP
-- **Power BI:** Interactive Dashboards, DAX
+- **SQL:** 
+- **Excel:** 
+- **Power BI:** 
 
-📫 [LinkedIn](https://www.linkedin.com/in/susmita-malik-9206322a1/) | [GitHub](https://github.com/susmita-malik)
+📫 [LinkedIn](https://www.linkedin.com/in/susmita-malik-9206322a1/)  
+
+   [GitHub](https://github.com/susmita-malik)
+
+📫 [Email](mailto:susmitamalikp@gmail.com)
 
 ---
 
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
+
+
+
+
   
